@@ -1,0 +1,76 @@
+[2026-01-26 15:52:39] [INFO] EcoMetrics backend initialized
+[2026-01-26 15:52:39] [INFO] EcoMetrics backend initialized
+[2026-01-26 15:54:05] [INFO] EcoMetrics backend initialized
+[2026-01-26 15:54:32] [INFO] EcoMetrics backend initialized
+[2026-01-26 15:54:33] [INFO] [no-session] LOAD - SUCCESS - Loaded FleetFuel_Raw.csv (7 rows)
+[2026-01-26 15:55:13] [INFO] [sess_9d3489f9] EDIT - RECEIVED - Column rename: FUEL_TYPE -> Fuel_Type
+[2026-01-26 15:55:13] [INFO] [sess_9d3489f9] VALIDATE - SUCCESS - 1 change(s) validated
+[2026-01-26 15:55:13] [INFO] [sess_9d3489f9] SAVE - SUCCESS - Data saved to data/sessions/sess_9d3489f9/fleetfuel_modified.csv
+[2026-01-26 15:55:23] [INFO] [sess_9d3489f9] CALC - START - Running calculation pipeline
+[2026-01-26 15:55:23] [ERROR] [sess_9d3489f9] CALC - FAILED - 'Subtype'
+[2026-01-26 15:56:07] [INFO] [sess_9d3489f9] CALC - START - Running calculation pipeline
+[2026-01-26 15:56:07] [ERROR] [sess_9d3489f9] CALC - FAILED - 'Subtype'
+[2026-01-26 15:59:00] [INFO] EcoMetrics backend initialized
+[2026-01-26 15:59:03] [INFO] [sess_9d3489f9] CALC - START - Running calculation pipeline
+[2026-01-26 15:59:03] [INFO] [sess_9d3489f9] CALC - COMPLETE - 21 records, total mtCO2e: 2.28537
+[2026-01-26 15:59:23] [INFO] [sess_b5f8b27b] EDIT - RECEIVED - Column rename: YEAR -> 123
+[2026-01-26 15:59:23] [ERROR] [sess_b5f8b27b] VALIDATE - FAILED - Change 0: Column name '123' is invalid: cannot be a pure number
+[2026-01-26 15:59:37] [INFO] [no-session] LOAD - SUCCESS - Loaded FleetFuel_Invalid.csv (4 rows)
+[2026-01-26 17:01:23] [INFO] EcoMetrics backend initialized
+[2026-01-26 17:01:23] [INFO] EcoMetrics backend initialized
+[2026-01-26 17:08:35] [INFO] EcoMetrics backend initialized
+[2026-01-26 17:08:36] [INFO] EcoMetrics backend initialized
+[2026-01-26 17:09:12] [INFO] [no-session] LOAD - SUCCESS - Loaded FleetFuel_Raw.csv (7 rows)
+[2026-01-26 17:09:32] [ERROR] [no-session] LOAD - FAILED - Missing 'type' parameter
+[2026-01-26 17:10:04] [INFO] [sess_321749fe] EDIT - RECEIVED - Column rename: FUEL_TYPE -> Fuel_Type
+[2026-01-26 17:10:04] [INFO] [sess_321749fe] VALIDATE - SUCCESS - 1 change(s) validated
+[2026-01-26 17:10:04] [INFO] [sess_321749fe] SAVE - SUCCESS - Data saved to data/sessions/sess_321749fe/fleetfuel_modified.csv
+[2026-01-26 17:10:44] [INFO] [sess_abc12345] CALC - START - Running calculation pipeline
+[2026-01-26 17:10:44] [INFO] [sess_abc12345] CALC - COMPLETE - 21 records, total mtCO2e: 2.28537
+[2026-01-28 13:49:07] [INFO] EcoMetrics backend initialized
+[2026-01-28 13:49:08] [INFO] EcoMetrics backend initialized
+[2026-01-28 13:55:49] [INFO] EcoMetrics backend initialized
+[2026-01-28 13:55:49] [INFO] EcoMetrics backend initialized
+[2026-01-28 13:56:56] [INFO] [test123] CALC - START - Running calculation pipeline
+[2026-01-28 13:56:56] [INFO] [test123] CALC - COMPLETE - 21 records, total mtCO2e: 2.28537
+[2026-01-28 14:01:31] [INFO] [test123] CALC - START - Running calculation pipeline
+[2026-01-28 14:01:32] [INFO] [test123] CALC - COMPLETE - 21 records, total mtCO2e: 2.28537
+[2026-01-28 14:13:43] [INFO] EcoMetrics backend initialized
+[2026-01-28 14:13:43] [INFO] EcoMetrics backend initialized
+[2026-01-28 14:16:36] [INFO] [sess_1769638455193_t8jqfom8a] CALC - START - Running calculation pipeline
+[2026-01-28 14:16:36] [INFO] [sess_1769638455193_t8jqfom8a] CALC - COMPLETE - 21 records, total mtCO2e: 2.28537
+[2026-01-28 14:18:35] [INFO] [sess_1769638699678_87hf4ufdr] CALC - START - Running calculation pipeline
+[2026-01-28 14:18:35] [INFO] [sess_1769638699678_87hf4ufdr] CALC - COMPLETE - 21 records, total mtCO2e: 2.28537
+[2026-01-28 14:40:19] [INFO] [sess_1769640009811_ggrpaofd6] CALC - START - Running calculation pipeline
+[2026-01-28 14:40:19] [INFO] [sess_1769640009811_ggrpaofd6] CALC - COMPLETE - 21 records, total mtCO2e: 2.28537
+[2026-01-28 15:22:45] [INFO] EcoMetrics backend initialized
+[2026-01-28 15:22:45] [INFO] EcoMetrics backend initialized
+[2026-01-28 15:30:48] [INFO] EcoMetrics backend initialized
+[2026-01-28 15:30:49] [INFO] EcoMetrics backend initialized
+[2026-01-28 15:31:07] [INFO] [no-session] LOAD - SUCCESS - Loaded EFID_Reference.csv (9 rows)
+[2026-01-28 15:31:07] [INFO] [no-session] LOAD - SUCCESS - Loaded EFID_Reference.csv (9 rows)
+[2026-01-28 15:31:07] [INFO] [no-session] LOAD - SUCCESS - Loaded FleetFuel_Raw.csv (7 rows)
+[2026-01-28 15:31:07] [INFO] [no-session] LOAD - SUCCESS - Loaded FleetFuel_Raw.csv (7 rows)
+[2026-01-28 15:32:11] [INFO] [sess_1769643059052_aiekfi6ec] CALC - START - Running calculation pipeline
+[2026-01-28 15:32:11] [INFO] [sess_1769643059052_aiekfi6ec] CALC - COMPLETE - 21 records, total mtCO2e: 2.28537
+[2026-01-28 15:34:25] [INFO] [no-session] LOAD - SUCCESS - Loaded EFID_Reference.csv (9 rows)
+[2026-01-28 15:34:25] [INFO] [no-session] LOAD - SUCCESS - Loaded EFID_Reference.csv (9 rows)
+[2026-01-28 15:34:25] [INFO] [no-session] LOAD - SUCCESS - Loaded FleetFuel_Raw.csv (7 rows)
+[2026-01-28 15:34:25] [INFO] [no-session] LOAD - SUCCESS - Loaded FleetFuel_Raw.csv (7 rows)
+[2026-01-28 15:34:46] [INFO] [sess_1769643243384_g1vuerlr9] CALC - START - Running calculation pipeline
+[2026-01-28 15:34:46] [INFO] [sess_1769643243384_g1vuerlr9] CALC - COMPLETE - 21 records, total mtCO2e: 2.28537
+[2026-01-28 15:40:55] [INFO] [no-session] LOAD - SUCCESS - Loaded EFID_Reference.csv (9 rows)
+[2026-01-28 15:40:55] [INFO] [no-session] LOAD - SUCCESS - Loaded EFID_Reference.csv (9 rows)
+[2026-01-28 15:40:55] [INFO] [no-session] LOAD - SUCCESS - Loaded FleetFuel_Raw.csv (7 rows)
+[2026-01-28 15:40:55] [INFO] [no-session] LOAD - SUCCESS - Loaded FleetFuel_Raw.csv (7 rows)
+[2026-01-28 15:41:05] [INFO] [sess_1769643446818_8jo7dn813] CALC - START - Running calculation pipeline
+[2026-01-28 15:41:05] [INFO] [sess_1769643446818_8jo7dn813] CALC - COMPLETE - 21 records, total mtCO2e: 2.28537
+[2026-01-28 20:09:09] [INFO] [no-session] LOAD - SUCCESS - Loaded EFID_Reference.csv (9 rows)
+[2026-01-28 20:09:09] [INFO] [no-session] LOAD - SUCCESS - Loaded EFID_Reference.csv (9 rows)
+[2026-01-28 20:09:09] [INFO] [no-session] LOAD - SUCCESS - Loaded FleetFuel_Raw.csv (7 rows)
+[2026-01-28 20:09:09] [INFO] [no-session] LOAD - SUCCESS - Loaded FleetFuel_Raw.csv (7 rows)
+[2026-01-28 20:10:25] [INFO] [sess_1769659685176_txxdcl8nn] CALC - START - Running calculation pipeline
+[2026-01-28 20:10:25] [INFO] [sess_1769659685176_txxdcl8nn] CALC - COMPLETE - 21 records, total mtCO2e: 2.28537
+[2026-01-28 20:25:45] [INFO] EcoMetrics backend initialized
+[2026-01-28 20:27:13] [INFO] EcoMetrics backend initialized
+[2026-01-28 20:27:13] [INFO] EcoMetrics backend initialized
